@@ -1,0 +1,14 @@
+{{/*
+  head-additions.html — KarakoramTech custom head injection.
+  Overrides the Ananke default to add JetBrains Mono and custom CSS.
+*/}}
+
+<!-- Google Fonts: JetBrains Mono for cryptographic aesthetic -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- KarakoramTech Custom Theme Overrides -->
+<link rel="stylesheet" href="{{ "css/custom.css" | relURL }}">
+
+{{- partials.Include "hook.html" (dict "hook" "head-end" "context" .) -}}

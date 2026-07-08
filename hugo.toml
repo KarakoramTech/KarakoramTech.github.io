@@ -1,0 +1,111 @@
+# ─────────────────────────────────────────────────────────────
+# KarakoramTech — Hugo Site Configuration
+# Target: GitHub Pages (github.com/KarakoramTech/KarakoramTech.github.io)
+# Theme:  Ananke (gohugo-ananke-theme)
+# ─────────────────────────────────────────────────────────────
+
+baseURL          = "https://karakoramtech.github.io/"
+languageCode     = "en-us"
+title            = "KarakoramTech | AI-First Information Security"
+theme            = "ananke"
+defaultContentLanguage = "en"
+
+# GitHub Pages publishes from /docs or a gh-pages branch.
+# If using a project page (not user/org page), uncomment publishDir:
+# publishDir = "docs"
+
+# ── Build & Rendering ────────────────────────────────────────
+enableRobotsTXT  = true
+enableEmoji      = true
+pygmentsCodeFences = true
+pygmentsUseClasses = true
+
+[minify]
+  disableHTML = false
+
+[markup]
+  [markup.highlight]
+    style       = "monokai"
+    lineNos     = false
+    guessSyntax = true
+    codeFences  = true
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+# ── Author / Social ──────────────────────────────────────────
+[author]
+  name = "KarakoramTech Engineering"
+
+[params]
+  description        = "AI-first information security — kernel-level malware detection, zero-trust PKI, and hardware-rooted cryptographic engineering."
+  favicon            = ""
+  site_logo          = ""
+  background_color_class = "bg-black"
+  custom_background_color = "#0a0a0f"
+  custom_text_color    = "#e0e0e0"
+  github               = "https://github.com/KarakoramTech"
+  linkedin             = "https://linkedin.com/company/karakoramtech"
+  twitter              = "https://x.com/KarakoramTech"
+  recent_posts_number  = 5
+  ananke_socials       = []
+
+  [params.style]
+    darkest   = "#0a0a0f"
+    dark      = "#111118"
+    mid       = "#1a1a24"
+    light     = "#e0e0e0"
+    accent    = "#00e5a0"
+
+# ── Main Navigation Menu ─────────────────────────────────────
+[[menu.main]]
+  identifier = "home"
+  name       = "Home"
+  url        = "/"
+  weight     = 1
+
+[[menu.main]]
+  identifier = "products"
+  name       = "Products"
+  url        = "/products/"
+  weight     = 2
+
+[[menu.main]]
+  identifier = "services"
+  name       = "Services"
+  url        = "/services/"
+  weight     = 3
+
+[[menu.main]]
+  identifier = "blog"
+  name       = "Blog"
+  url        = "/blog/"
+  weight     = 4
+
+[[menu.main]]
+  identifier = "about"
+  name       = "About Us"
+  url        = "/about/"
+  weight     = 5
+
+[[menu.main]]
+  identifier = "contact"
+  name       = "Contact"
+  url        = "/contact/"
+  weight     = 6
+
+# ── Permalinks ───────────────────────────────────────────────
+[permalinks]
+  blog = "/blog/:year/:month/:slug/"
+
+# ── Taxonomies ───────────────────────────────────────────────
+[taxonomies]
+  tag      = "tags"
+  category = "categories"
+  series   = "series"
+
+# ── Sitemap ──────────────────────────────────────────────────
+[sitemap]
+  changefreq = "monthly"
+  priority   = 0.5
+  filename   = "sitemap.xml"
